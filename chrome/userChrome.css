@@ -1,0 +1,45 @@
+/* Фон пустой вкладки под 3D ASCII-паука */
+#zen-tabbox-wrapper,
+#tabbrowser-tabbox,
+#tabbrowser-tabpanels,
+#tabbrowser-tabpanels .browserContainer,
+#tabbrowser-tabpanels .browserStack {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+#zen-main-app-wrapper,
+#zen-appcontent-wrapper {
+  --zen-main-browser-background: #000000 !important;
+  --zen-main-browser-background-toolbar: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+}
+
+#tabbrowser-tabpanels {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Прозрачная подложка Ctrl + T под 3D ASCII-глаз */
+#urlbar[open],
+#urlbar[zen-floating-urlbar="true"] {
+  overflow: visible !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+#urlbar[open] > #urlbar-background,
+#urlbar[zen-floating-urlbar="true"] > #urlbar-background {
+  display: none !important;
+}
+
+#urlbar[open] > .urlbar-input-container,
+#urlbar[open] > .urlbarView,
+#urlbar[zen-floating-urlbar="true"] > .urlbar-input-container,
+#urlbar[zen-floating-urlbar="true"] > .urlbarView {
+  position: relative !important;
+  z-index: 5 !important;
+  background: transparent !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 0 6px rgba(0, 0, 0, 0.8) !important;
+}
